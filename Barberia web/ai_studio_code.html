@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería Premium | Estilo y Clase</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-[#0a0a0a] text-white font-['Montserrat']">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-[#d4af37]/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-['Playfair_Display'] font-bold tracking-widest text-[#d4af37]">BARBERÍA <span class="text-white">PREMIUM</span></h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#inicio" class="hover:text-[#d4af37] transition px-3 py-2">Inicio</a>
+                        <a href="#servicios" class="hover:text-[#d4af37] transition px-3 py-2">Servicios</a>
+                        <a href="#galeria" class="hover:text-[#d4af37] transition px-3 py-2">Galería</a>
+                        <a href="#contacto" class="hover:text-[#d4af37] transition px-3 py-2">Contacto</a>
+                        <a href="https://wa.me/123456789" target="_blank" class="bg-[#d4af37] text-black px-6 py-2 rounded-full font-bold hover:bg-white transition">RESERVAR</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-[#d4af37] focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-black border-b border-[#d4af37]/20 px-4 pt-2 pb-6 space-y-2">
+            <a href="#inicio" class="block hover:text-[#d4af37] py-2 text-center">Inicio</a>
+            <a href="#servicios" class="block hover:text-[#d4af37] py-2 text-center">Servicios</a>
+            <a href="#galeria" class="block hover:text-[#d4af37] py-2 text-center">Galería</a>
+            <a href="#contacto" class="block hover:text-[#d4af37] py-2 text-center">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" 
+                 alt="Barbería de fondo" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent to-[#0a0a0a]"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4" data-aos="fade-up">
+            <h2 class="text-[#d4af37] uppercase tracking-[0.3em] mb-4">Corte de pelo & Afeitado</h2>
+            <h1 class="text-5xl md:text-8xl font-['Playfair_Display'] mb-8">Elegancia en <br> Cada Detalle</h1>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#servicios" class="border-2 border-[#d4af37] text-[#d4af37] px-8 py-3 rounded-sm hover:bg-[#d4af37] hover:text-black transition duration-300 font-bold">VER SERVICIOS</a>
+                <a href="https://wa.me/123456789" class="bg-[#d4af37] text-black px-8 py-3 rounded-sm hover:bg-white transition duration-300 font-bold">RESERVAR CITA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-24 px-4 max-w-7xl mx-auto">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-[#d4af37] text-sm tracking-widest uppercase mb-2">Lo que ofrecemos</h2>
+            <h3 class="text-4xl font-['Playfair_Display']">Nuestros Servicios</h3>
+            <div class="w-20 h-1 bg-[#d4af37] mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-8 border border-white/10 bg-white/5 hover:border-[#d4af37] transition group" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-solid fa-scissors text-4xl text-[#d4af37] mb-6"></i>
+                <h4 class="text-2xl font-bold mb-4">Corte de Cabello</h4>
+                <p class="text-gray-400 mb-6">Cortes modernos y clásicos adaptados a tu estilo personal.</p>
+                <span class="text-[#d4af37] font-bold text-xl">$25.00</span>
+            </div>
+            <div class="p-8 border border-white/10 bg-white/5 hover:border-[#d4af37] transition group" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-solid fa-razor text-4xl text-[#d4af37] mb-6"></i>
+                <h4 class="text-2xl font-bold mb-4">Arreglo de Barba</h4>
+                <p class="text-gray-400 mb-6">Perfilado, recorte y cuidado con aceites esenciales.</p>
+                <span class="text-[#d4af37] font-bold text-xl">$15.00</span>
+            </div>
+            <div class="p-8 border border-white/10 bg-white/5 hover:border-[#d4af37] transition group" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fa-solid fa-soap text-4xl text-[#d4af37] mb-6"></i>
+                <h4 class="text-2xl font-bold mb-4">Afeitado Clásico</h4>
+                <p class="text-gray-400 mb-6">Experiencia tradicional con toalla caliente y navaja.</p>
+                <span class="text-[#d4af37] font-bold text-xl">$20.00</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="py-24 bg-white/5">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h3 class="text-4xl font-['Playfair_Display']">Nuestra Galería</h3>
+                <div class="w-20 h-1 bg-[#d4af37] mx-auto mt-4"></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=500&q=80" class="w-full h-64 object-cover hover:opacity-70 transition cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=500&q=80" class="w-full h-64 object-cover hover:opacity-70 transition cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1599351431247-f10b21ce560d?auto=format&fit=crop&w=500&q=80" class="w-full h-64 object-cover hover:opacity-70 transition cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1512690196252-7170ef71aac8?auto=format&fit=crop&w=500&q=80" class="w-full h-64 object-cover hover:opacity-70 transition cursor-pointer">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <footer id="contacto" class="bg-black border-t border-[#d4af37]/20 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+            <div>
+                <h4 class="text-[#d4af37] text-xl font-bold mb-6 italic font-['Playfair_Display']">Barbería Premium</h4>
+                <p class="text-gray-400">Dedicados al arte de la barbería clásica desde 2010.</p>
+            </div>
+            <div>
+                <h4 class="text-[#d4af37] text-xl font-bold mb-6">Horarios</h4>
+                <ul class="text-gray-400 space-y-2">
+                    <li>Lunes - Viernes: 10:00 - 20:00</li>
+                    <li>Sábados: 09:00 - 18:00</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-[#d4af37] text-xl font-bold mb-6">Ubicación</h4>
+                <p class="text-gray-400">Calle Lujo 123, Madrid, España</p>
+            </div>
+        </div>
+        <div class="text-center text-gray-600 text-sm border-t border-white/5 pt-8">
+            &copy; 2024 Barbería Premium.
+        </div>
+    </footer>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/123456789" target="_blank" class="fixed bottom-8 right-8 bg-[#25d366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform z-[100]">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
